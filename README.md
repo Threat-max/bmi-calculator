@@ -1,7 +1,7 @@
 # Assignment 1: BMI Calculator with Routing in Node.js
 
-**Student:** _Your Name_  
-**Group:** _Your Group_  
+**Student:** Arsen Tolendi
+**Group:** SE - 2512  
 **Course:** WEB Technologies 2 (Back End)
 
 ## Objective
